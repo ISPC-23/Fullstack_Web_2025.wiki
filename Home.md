@@ -7,13 +7,11 @@ Tienda Full - Venta de bicicletas
 * **Barletta Fernando** - (_Developer_)
 * **Blasiche Andrés** - (_Developer_)
 * **Cabrera Veronica Soledad** - (_Developer_)
-* **Caminos Picco Diego Emanuel** - (_Developer_)
-* **Castillo Fernanda** - (_Developer_)
 * **Krenn Federico** - (**_Scrum Master_**)
-* **Liendo Germán** - (_Developer_)
 * **Gillini Emiliano** - (_Developer_)
+* **Beltramone Mateo** - (_Developer_)
+
 
 ## Novedades del equipo
 
-- Sumamos al equipo nuevos integrantes: Gillini Emiliano y Caminos Picco Diego Emanuel.
-- El compañero Ancillotti Lautaro abandona la tecnicatura
+-Sumamos al compañero Beltramone Mateo 
