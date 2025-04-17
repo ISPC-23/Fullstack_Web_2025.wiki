@@ -210,42 +210,42 @@ El sistema "Tienda Full" será un producto diseñado para operar en entornos web
 
 ### 3.1 Requisitos Funcionales
 
-### RF1. Registro de usuarios
+RF1. Registro de usuarios
 - El sistema deberá permitir que los usuarios se registren proporcionando datos como nombre completo, correo electrónico y contraseña.
 
-### RF2. Inicio de sesión
+RF2. Inicio de sesión
 - El sistema permitirá a los usuarios iniciar sesión con su correo electrónico y contraseña previamente registrados.
 
-### RF3. Recuperación de contraseña
+RF3. Recuperación de contraseña
 - El sistema deberá permitir la recuperación de contraseña a través del correo electrónico registrado.
 
-### RF4. Navegación del catálogo
+RF4. Navegación del catálogo
 - El sistema mostrará un catálogo con los productos disponibles (bicicletas, accesorios, repuestos, etc.).
 - Los usuarios podrán aplicar filtros por categoría, precio y disponibilidad.
 
-### RF5. Gestión del carrito de compras
+RF5. Gestión del carrito de compras
 - Los usuarios podrán agregar productos al carrito, modificar cantidades y eliminarlos antes de realizar la compra.
 
-### RF6. Realización de pedidos
+RF6. Realización de pedidos
 - El sistema permitirá que los usuarios realicen un pedido seleccionando los productos del carrito, ingresando los datos de envío y seleccionando un método de pago.
 
-### RF7. Gestión de productos (Administrador)
+RF7. Gestión de productos (Administrador)
 - El administrador podrá crear, editar y eliminar productos del catálogo.
 - Cada producto incluirá campos como nombre, descripción, precio, stock disponible, imagen y categoría.
 
-### RF8. Historial de compras (Usuario)
+RF8. Historial de compras (Usuario)
 - Los usuarios podrán acceder a un historial de pedidos con detalles como productos comprados, fecha y estado del pedido.
 
-### RF9. Gestión de pedidos (Administrador)
+RF9. Gestión de pedidos (Administrador)
 - El administrador podrá visualizar todos los pedidos realizados por los usuarios, junto con su estado (pendiente, enviado, entregado, cancelado).
 
-### RF10. Seguimiento de pedidos
+RF10. Seguimiento de pedidos
 - El sistema mostrará el estado actualizado de cada pedido al usuario (por ejemplo: en preparación, enviado, entregado).
 
-### RF11. Métodos de pago
+RF11. Métodos de pago
 - El sistema integrará al menos una pasarela de pago que permita transacciones seguras (por ejemplo: tarjeta de crédito/débito, transferencia bancaria, o plataformas como PayPal/MercadoPago).
 
-### RF12. Gestión de perfiles de usuario
+RF12. Gestión de perfiles de usuario
 - Los usuarios podrán visualizar y editar su información personal (nombre, dirección, contraseña, etc.).
 
 
@@ -265,39 +265,39 @@ Incluir casos de uso.
 
 ### 3.2 Requisitos No Funcionales
 
-### RNF1. Usabilidad
+RNF1. Usabilidad
 - El sistema deberá contar con una interfaz intuitiva y fácil de usar, tanto para los usuarios como para los administradores.
 - El tiempo de aprendizaje del usuario promedio no deberá superar los 5 minutos para las tareas básicas (registro, navegación y compra).
 
-### RNF2. Accesibilidad
+RNF2. Accesibilidad
 - El sistema debe cumplir con los estándares básicos de accesibilidad web.
 - Debe permitir el uso con lectores de pantalla y ser navegable mediante teclado.
 
-### RNF3. Adaptabilidad y diseño responsive
+RNF3. Adaptabilidad y diseño responsive
 - El sistema deberá adaptarse correctamente a diferentes resoluciones y tamaños de pantalla (dispositivos móviles, tabletas y computadoras de escritorio).
 - Todas las funcionalidades deben mantenerse disponibles y funcionales sin importar el tipo de dispositivo.
 
-### RNF4. Rendimiento
+RNF4. Rendimiento
 - El tiempo de carga de las páginas principales (inicio, catálogo, carrito, etc.) no deberá superar los 3 segundos bajo condiciones normales de red.
 
-### RNF5. Seguridad
+RNF5. Seguridad
 - Las contraseñas deberán almacenarse de forma cifrada (hashing seguro).
 - La comunicación entre cliente y servidor deberá estar protegida mediante HTTPS.
 - Se implementarán validaciones de entrada para prevenir ataques como inyecciones SQL o XSS.
 
-### RNF6. Escalabilidad
+RNF6. Escalabilidad
 - El sistema deberá estar diseñado de forma modular que permita la incorporación futura de nuevas funcionalidades (por ejemplo: sistema de puntos, opiniones de productos, integración con redes sociales).
 
-### RNF7. Mantenibilidad
+RNF7. Mantenibilidad
 - El código fuente del sistema deberá estar documentado y estructurado de manera que facilite futuras actualizaciones o correcciones de errores.
 
-### RNF8. Compatibilidad
+RNF8. Compatibilidad
 - El sistema deberá ser compatible con los navegadores más utilizados (Google Chrome, Mozilla Firefox, Microsoft Edge, Safari) en sus versiones recientes.
 
-### RNF9. Disponibilidad
+RNF9. Disponibilidad
 - El sistema deberá estar disponible al menos el 99% del tiempo durante el horario comercial establecido.
 
-### RNF10. Backup y recuperación
+RNF10. Backup y recuperación
 - El sistema deberá contar con mecanismos automáticos de respaldo diario de la base de datos.
 - En caso de fallo, deberá permitir la recuperación del sistema a partir de la última copia de seguridad en un plazo máximo de 2 horas.
 
