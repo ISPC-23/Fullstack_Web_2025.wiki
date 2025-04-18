@@ -303,11 +303,76 @@ RNF10. Backup y recuperación
 
 
 
-3.3 Interfaces Externas 
+### 3.3 Interfaces Externas 
+
 3.3.1 Interfaces de Hardware. 
-Identificar dispositivos físicos necesarios para operar el sistema.
-3.3.2 Interfaces de Software. 
-Explicar cómo el sistema se conectará con otras aplicaciones, modulos o servicios.
-3.3.3 Interfaces de Comunicación. 
-Describir protocolos, redes y mecanismos utilizados para el intercambio de información
+
+El sistema web e-commerce no requiere hardware especializado, ya que funcionará sobre una infraestructura estándar de computación. A continuación se describen los dispositivos físicos necesarios para los distintos actores del sistema:
+
+a) Para los usuarios finales (clientes)
+- **Dispositivo de acceso:** Computadora de escritorio, laptop, tablet o teléfono móvil con conexión a Internet.
+- **Periféricos recomendados:** Teclado y ratón (en caso de equipos de escritorio o laptops), pantalla táctil en dispositivos móviles.
+- **Navegador web:** Compatible con navegadores modernos (Google Chrome, Mozilla Firefox, Microsoft Edge, Safari).
+
+b) Para el administrador del sistema
+- **Computadora personal o laptop:** Para la gestión del catálogo, pedidos e historial de ventas.
+- **Acceso a Internet estable:** Para garantizar una conexión continua al sistema de administración en línea.
+- **Navegador web:** Compatible con los estándares del sistema (HTML5, CSS3, JavaScript).
+c) Para el servidor (si se aloja localmente)
+- **Servidor físico o virtual:** Con especificaciones mínimas recomendadas:
+  - Procesador de al menos 2 núcleos (Intel i5 o equivalente).
+  - Memoria RAM de 8 GB o superior.
+  - Almacenamiento SSD de mínimo 100 GB.
+  - Conectividad a Internet con IP fija (opcional, si se autohospeda).
+-**En nuestro caso utilizamos servicios de hosting en la nube, por ello el proveedor se encargará del hardware necesario para el despliegue del sistema.**
+
+### 3.3.2 Interfaces de Software. 
+
+El sistema web e-commerce se integrará con distintos módulos y servicios de software para garantizar el funcionamiento completo de la plataforma. A continuación se detallan las interfaces más relevantes:
+
+a) Base de datos
+- El sistema se conectará con un sistema de gestión de bases de datos (ej. MySQL) para almacenar y gestionar información relacionada con usuarios, productos, pedidos, historial de compras y configuraciones del sistema.
+
+b) Pasarela de pago
+- El sistema se integrará con una pasarela de pago externa (por ejemplo mercado pago) mediante APIs REST.
+- La integración permitirá procesar pagos de manera segura, sin almacenar información sensible (como datos de tarjetas) en los servidores del sistema.
+
+c) Servicios de correo electrónico
+- Se utilizará un servicio de envío de correos electrónicos (por ejemplo, SendGrid, Mailgun o SMTP configurado) para notificaciones automáticas como confirmación de registro, recibo de pedidos y actualizaciones de estado.
+
+d) API del sistema (futura expansión)
+- El sistema podrá exponer una API RESTful propia para permitir la integración con aplicaciones móviles u otros sistemas externos, como plataformas de logística o CRM.
+
+e) Frameworks y dependencias
+- El sistema utilizará frameworks y bibliotecas para el desarrollo frontend y backend, como:
+  - **Frontend:**  Angular  (según elección del equipo de desarrollo).
+  - **Backend:** Node.js, Django o similar.
+  - **Otras librerías:** Bootstrap para diseño responsivo, Axios o Fetch para consumo de APIs.
+
+ f) Sistema operativo
+- El sistema estará alojado en servidores con sistema operativo Linux (Ubuntu Server u otra distribución), aunque será accesible desde cualquier sistema operativo moderno mediante navegador web.
+
+### 3.3.3 Interfaces de Comunicación. 
+
+El sistema utilizará diversos protocolos y mecanismos de red para el intercambio de información entre sus componentes internos y servicios externos. A continuación se detallan los principales aspectos de la comunicación:
+
+a) Protocolo HTTP/HTTPS
+- La comunicación entre el cliente (navegador del usuario) y el servidor web se realizará mediante el protocolo HTTP.
+- Se utilizará HTTPS (HTTP sobre TLS) para garantizar una conexión segura, especialmente en procesos que involucren datos sensibles como el inicio de sesión o el pago.
+
+b) Comunicación con la base de datos
+- El backend del sistema se conectará a una base de datos mediante el protocolo específico del gestor utilizado.
+- La conexión estará protegida por credenciales de acceso y, si es necesario, se utilizará cifrado para los datos en tránsito.
+
+c) APIs REST
+- La integración con servicios externos como pasarelas de pago, servicios de correo y otros módulos se realizará mediante APIs RESTful que utilizan el protocolo HTTPS y envían datos en formato JSON.
+
+d) Correo electrónico (SMTP o API)
+- Para el envío de notificaciones automáticas (como confirmación de registro o pedido), se utilizará el protocolo SMTP o la API de un proveedor de correos (como SendGrid o Mailgun).
+
+e) Red de infraestructura
+- El sistema estará alojado en un servidor conectado a Internet.
+- La disponibilidad y rendimiento del sistema dependerán de la calidad del servicio de red proporcionado por el proveedor de hosting.
+
+
 
