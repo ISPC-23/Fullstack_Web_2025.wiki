@@ -14,4 +14,4 @@ Tienda Full - Venta de bicicletas
 
 ## Novedades del equipo
 
--Sumamos al compañero Beltramone Mateo 
+- El equipo se conforma con los mismos integrantes en el 2024, a excepción de dos estudiantes que se abandonaron la carrera. 
