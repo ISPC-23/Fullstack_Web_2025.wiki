@@ -249,19 +249,11 @@ RF12. Gestión de perfiles de usuario
 - Los usuarios podrán visualizar y editar su información personal (nombre, dirección, contraseña, etc.).
 
 
-### 3.1.1 Product Backlog
+### 3.1.1 Product Backlog y historias de usuario
 
-Crear una lista priorizada de historias de usuario, tareas o requisitos funcionales necesarios para el sistema. 
-Proveer un espacio para completar:
-id de cada historia
-descripción de la historia de usuario
-prioridad (alta, media, baja)
-estado actual.
-us01- como rol quiero tal cosa para ..
-
-### 3.2.2 Casos de Uso
-
-Incluir casos de uso.
+[Acceso al product backlog + historias de usuario](
+https://docs.google.com/spreadsheets/d/1eZyrNyid9IYC4XNdslFosN1I9vQATA-b/edit?usp=sharing&ouid=101591137978457647779&rtpof=true&sd=true
+)
 
 ### 3.2 Requisitos No Funcionales
 
