@@ -252,7 +252,7 @@ RF12. Gestión de perfiles de usuario
 ### 3.1.1 Product Backlog y historias de usuario
 
 [Acceso al product backlog + historias de usuario](
-https://docs.google.com/spreadsheets/d/1eZyrNyid9IYC4XNdslFosN1I9vQATA-b/edit?usp=sharing&ouid=101591137978457647779&rtpof=true&sd=true
+https://docs.google.com/spreadsheets/d/1JdPIkt9fSdkTc84xmPQ4llDX9_u1-tUj/edit?gid=641564730#gid=641564730
 )
 
 ### 3.2 Requisitos No Funcionales
