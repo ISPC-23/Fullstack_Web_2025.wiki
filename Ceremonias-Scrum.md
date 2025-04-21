@@ -43,10 +43,10 @@ medida que se van completando).
 
 **_Participa el total de los integrantes_**
 
-- Todos los integrante del equipo trabaja en la actualización del repositorio (wiki,documentación,issues,etc)
+- Todos los integrantes del equipo trabajan en la actualización del repositorio (wiki,documentación,issues,etc)
 - Verificamos que hayamos alcanzado el goal del sprint
 - Confirmamos el 100% del milestone correspondiente al sprint 0
-- Espacio de preguntas y respuestas acerca de lo realizo y pautas para el próximo sprint
+- Espacio de preguntas y respuestas acerca de lo realizado y pautas para el próximo sprint
 - Revisamos y acomodamos el product backlog
 
 
