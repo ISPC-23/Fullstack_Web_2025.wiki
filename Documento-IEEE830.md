@@ -248,13 +248,6 @@ RF11. Métodos de pago
 RF12. Gestión de perfiles de usuario
 - Los usuarios podrán visualizar y editar su información personal (nombre, dirección, contraseña, etc.).
 
-
-### 3.1.1 Product Backlog y historias de usuario
-
-[Acceso al product backlog + historias de usuario](
-https://docs.google.com/spreadsheets/d/1JdPIkt9fSdkTc84xmPQ4llDX9_u1-tUj/edit?gid=641564730#gid=641564730
-)
-
 ### 3.2 Requisitos No Funcionales
 
 RNF1. Usabilidad
@@ -297,7 +290,7 @@ RNF10. Backup y recuperación
 
 ### 3.3 Interfaces Externas 
 
-3.3.1 Interfaces de Hardware. 
+#### 3.3.1 Interfaces de Hardware. 
 
 El sistema web e-commerce no requiere hardware especializado, ya que funcionará sobre una infraestructura estándar de computación. A continuación se describen los dispositivos físicos necesarios para los distintos actores del sistema:
 
@@ -318,7 +311,7 @@ c) Para el servidor (si se aloja localmente)
   - Conectividad a Internet con IP fija (opcional, si se autohospeda).
 -**En nuestro caso utilizamos servicios de hosting en la nube, por ello el proveedor se encargará del hardware necesario para el despliegue del sistema.**
 
-### 3.3.2 Interfaces de Software. 
+#### 3.3.2 Interfaces de Software. 
 
 El sistema web e-commerce se integrará con distintos módulos y servicios de software para garantizar el funcionamiento completo de la plataforma. A continuación se detallan las interfaces más relevantes:
 
@@ -344,7 +337,7 @@ e) Frameworks y dependencias
  f) Sistema operativo
 - El sistema estará alojado en servidores con sistema operativo Linux (Ubuntu Server u otra distribución), aunque será accesible desde cualquier sistema operativo moderno mediante navegador web.
 
-### 3.3.3 Interfaces de Comunicación. 
+#### 3.3.3 Interfaces de Comunicación. 
 
 El sistema utilizará diversos protocolos y mecanismos de red para el intercambio de información entre sus componentes internos y servicios externos. A continuación se detallan los principales aspectos de la comunicación:
 
