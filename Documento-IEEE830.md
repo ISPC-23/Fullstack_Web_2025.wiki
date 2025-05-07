@@ -7,21 +7,21 @@ Proyecto: Sitio de E-commerce para bicicletería "Tienda Full"
 ***
 
 
-## Ficha del documento
+# Ficha del documento
 
 |  Fecha  | Revisión | Autor | Referencia de Cambio|
 |---------|----------|-------|-------------------------| 
 | 17/04/25 |  1.0.0   | Barletta, Blasiche, Cabrera, Krenn, Gillini, Beltramone| ✔️ | 
 
-## 1. Introducción
+# 1. Introducción
 
 Este documento es una Especificación de Requisitos de Software (ERS) para el Sistema de información para la gestión de stock y ventas de un ecommerce (TIenda Full). Esta especificación se ha estructurado basándose en las directrices dadas por el estándar IEEE Práctica Recomendada para Especificaciones de Requisitos Software ANSI/IEEE 830, 1998.
 
-### 1.1 Propósito
+## 1.1 Propósito
 
 El presente documento tiene como propósito definir las especificaciones funcionales para el desarrollo de un sistema web e-commerce que permitirá al administrador tener conocimiento de cuales son los pedidos, acceder al historial de ventas, dar de alta productos, editarlos o borrarlos. A su vez permitirá al usuario registrarse en el sitio, navegar por un catálogo, seleccionar productos para realizar el pedido y elegir la forma de pago.
 
-### 1.2 Audiencia Objetivo
+## 1.2 Audiencia Objetivo
 
 Esta especificación de requisitos está dirigida al usuario del sistema, que incluye tanto al administrador de la tienda de bicicletas como a los usuarios finales que utilizarán la plataforma web e-commerce.
 
@@ -30,12 +30,12 @@ El administrador utilizará el sistema para gestionar los productos (alta, edici
 Este documento también está dirigido a los desarrolladores encargados del diseño e implementación del sistema, al equipo de pruebas responsable de validar los requisitos, y a los diseñadores de interfaz de usuario (UI/UX) que deberán asegurar una experiencia intuitiva y amigable para el cliente final.
 
 
-### 1.3 Objetivo General
+## 1.3 Objetivo General
 
 Desarrollar un software que cumpla con un propósito claro y específico, brindando una solución efectiva y eficiente a las necesidades detectadas de los usuarios finales. En este sitio implementar un sistema web e-commerce para una tienda de bicicletas, que permita a los administradores gestionar productos, realizar seguimiento de pedidos y consultar el historial de ventas, y a los usuarios registrarse, explorar un catálogo en línea, seleccionar productos, realizar pedidos y elegir métodos de pago de forma segura y sencilla.
 
 
-### 1.4 Objetivos Específicos
+## 1.4 Objetivos Específicos
 
 -Permitir al administrador del sistema dar de alta, editar y eliminar productos del catálogo.
 - Implementar una funcionalidad que le permita al administrador visualizar los pedidos realizados por los clientes.
@@ -46,7 +46,7 @@ Desarrollar un software que cumpla con un propósito claro y específico, brinda
 - Asegurar que el sistema sea intuitivo, rápido y adaptable a dispositivos móviles (diseño responsive).
 - Garantizar la seguridad en el manejo de datos personales y financieros de los usuarios.
 
-### 1.5 Alcance
+## 1.5 Alcance
 
 **Inclusiones en el Alcance**:
 
@@ -68,7 +68,7 @@ Desarrollar un software que cumpla con un propósito claro y específico, brinda
    - Se permitirá a los usuarios iniciar sesión en sus cuentas.
    - La plataforma mantendrá perfiles de usuario para personalizar la experiencia de compra.
 
-### 1.6 Personal Involucrado
+## 1.6 Personal Involucrado
 
 <table>
   <thead>
@@ -126,7 +126,7 @@ Desarrollar un software que cumpla con un propósito claro y específico, brinda
   </tbody>
 <table>
 
-### 1.7 Definiciones, acrónimos y abreviaturas
+## 1.7 Definiciones, acrónimos y abreviaturas
 
 <table>
   <thead>
@@ -167,13 +167,13 @@ Desarrollar un software que cumpla con un propósito claro y específico, brinda
   </tbody>
 <table>
 
-### 1.8 Referencias
+## 1.8 Referencias
 
 |  Título del documento  | Referencia | 
 |------------------------|------------| 
 | Standard IEEE 830 - 1998 |  IEEE    | 
 
-### 1.9 Resumen
+## 1.9 Resumen
 
 Este documento se divide en varias secciones para proporcionar una comprensión completa de la Especificación de Requisitos de Software (ERS) para el proyecto del "Sitio de E-commerce para bicicletería 'Tienda Full'". A continuación, se presenta un resumen breve de las secciones principales:
 
@@ -183,20 +183,20 @@ Este documento se divide en varias secciones para proporcionar una comprensión 
 
 - **Sección 3: Requisitos Específicos**: Aquí se definen los requisitos específicos que el sistema debe satisfacer. Esto incluye detalles de historias de usuarios (US) y requisitos específicos para diferentes fases o iteraciones del proyecto.
 
-## 2. Descripción general
+# 2. Descripción general
 
-### 2.1 Perspectiva del producto
+## 2.1 Perspectiva del producto
 
 El sistema "Tienda Full" será un producto diseñado para operar en entornos web, lo que garantizará su acceso y utilización de manera rápida y eficaz a través de navegadores web convencionales. Esto permite a los administradores y usuarios acceder a las funcionalidades del sistema desde cualquier lugar con conexión a Internet, sin necesidad de instalar software adicional en sus dispositivos.
 
-### 2.2 Características de los usuarios
+## 2.2 Características de los usuarios
 
 |  Tipo de usuario  | Formación | Actividades | 
 |-------------------|-----------|-------------| 
 | Administrador     | Manejo de herramientas informáticas | Administración del sistema, CRUD de productos |
 | Cliente           | MUso de entornos web | Visualización del catálogo, elección de productos, comprar de los mismos, revisar compras, etc. |
 
-### 2.3 Restricciones
+## 2.3 Restricciones
 
 - Lenguajes y tecnologías en uso: Angular, Bootstrap, TypeScript, Python, Django y MySQL.
 
@@ -206,9 +206,9 @@ El sistema "Tienda Full" será un producto diseñado para operar en entornos web
 
 -  La utilización efectiva del sistema requiere una conexión a Internet estable. La falta de conexión puede afectar la capacidad de los usuarios para acceder y utilizar las funcionalidades del sistema.
 
-## 3. Requisitos específicos
+# 3. Requisitos específicos
 
-### 3.1 Requisitos Funcionales
+## 3.1 Requisitos Funcionales
 
 RF1. Registro de usuarios
 - El sistema deberá permitir que los usuarios se registren proporcionando datos como nombre completo, correo electrónico y contraseña.
@@ -248,7 +248,7 @@ RF11. Métodos de pago
 RF12. Gestión de perfiles de usuario
 - Los usuarios podrán visualizar y editar su información personal (nombre, dirección, contraseña, etc.).
 
-### 3.2 Requisitos No Funcionales
+## 3.2 Requisitos No Funcionales
 
 RNF1. Usabilidad
 - El sistema deberá contar con una interfaz intuitiva y fácil de usar, tanto para los usuarios como para los administradores.
@@ -286,11 +286,9 @@ RNF10. Backup y recuperación
 - El sistema deberá contar con mecanismos automáticos de respaldo diario de la base de datos.
 - En caso de fallo, deberá permitir la recuperación del sistema a partir de la última copia de seguridad en un plazo máximo de 2 horas.
 
+## 3.3 Interfaces Externas 
 
-
-### 3.3 Interfaces Externas 
-
-#### 3.3.1 Interfaces de Hardware. 
+### 3.3.1 Interfaces de Hardware. 
 
 El sistema web e-commerce no requiere hardware especializado, ya que funcionará sobre una infraestructura estándar de computación. A continuación se describen los dispositivos físicos necesarios para los distintos actores del sistema:
 
@@ -311,7 +309,7 @@ c) Para el servidor (si se aloja localmente)
   - Conectividad a Internet con IP fija (opcional, si se autohospeda).
 -**En nuestro caso utilizamos servicios de hosting en la nube, por ello el proveedor se encargará del hardware necesario para el despliegue del sistema.**
 
-#### 3.3.2 Interfaces de Software. 
+### 3.3.2 Interfaces de Software. 
 
 El sistema web e-commerce se integrará con distintos módulos y servicios de software para garantizar el funcionamiento completo de la plataforma. A continuación se detallan las interfaces más relevantes:
 
@@ -337,7 +335,7 @@ e) Frameworks y dependencias
  f) Sistema operativo
 - El sistema estará alojado en servidores con sistema operativo Linux (Ubuntu Server u otra distribución), aunque será accesible desde cualquier sistema operativo moderno mediante navegador web.
 
-#### 3.3.3 Interfaces de Comunicación. 
+### 3.3.3 Interfaces de Comunicación. 
 
 El sistema utilizará diversos protocolos y mecanismos de red para el intercambio de información entre sus componentes internos y servicios externos. A continuación se detallan los principales aspectos de la comunicación:
 
@@ -359,11 +357,11 @@ e) Red de infraestructura
 - El sistema estará alojado en un servidor conectado a Internet.
 - La disponibilidad y rendimiento del sistema dependerán de la calidad del servicio de red proporcionado por el proveedor de hosting.
 
-## 4. Product Backlog
+# 4. Product Backlog
 
 [Acceso al product backlog + historias de usuario](https://docs.google.com/spreadsheets/d/1JdPIkt9fSdkTc84xmPQ4llDX9_u1-tUj/edit?usp=drive_link&ouid=101591137978457647779&rtpof=true&sd=true)
 
-## 5. Sprints
+# 5. Sprints
 
 <table>
   <tbody>
