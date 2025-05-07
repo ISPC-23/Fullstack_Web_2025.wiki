@@ -359,11 +359,11 @@ e) Red de infraestructura
 - El sistema estará alojado en un servidor conectado a Internet.
 - La disponibilidad y rendimiento del sistema dependerán de la calidad del servicio de red proporcionado por el proveedor de hosting.
 
-## 4 Product Backlog
+## 4. Product Backlog
 
-[Acceso al product backlog + historias de usuario](https://docs.google.com/spreadsheets/d/1JdPIkt9fSdkTc84xmPQ4llDX9_u1-tUj/edit?usp=sharing&ouid=107081029740755772404&rtpof=true&sd=true)
+[Acceso al product backlog + historias de usuario](https://docs.google.com/spreadsheets/d/1JdPIkt9fSdkTc84xmPQ4llDX9_u1-tUj/edit?usp=drive_link&ouid=101591137978457647779&rtpof=true&sd=true)
 
-## 5 Sprints
+## 5. Sprints
 
 <table>
   <tbody>
@@ -381,7 +381,7 @@ e) Red de infraestructura
     </tr>
     <tr>
       <td>Calendario</td>
-      <td>Cierre semana 29/8</td>
+      <td>Cierre semana 21/04/2025</td>
     </tr>
     <tr>
       <td>Inconvenientes: </td>
@@ -398,7 +398,7 @@ e) Red de infraestructura
     </tr>
     <tr>
       <td>Sprint Backlog</td>
-      <td><a href="" target="_blank">Acceso al sprint backlog</a></td>
+      <td><a href="https://docs.google.com/spreadsheets/d/15w95D1SHaOGjGS4LCbU1ZW9yIst-yWTr/edit?usp=drive_link&ouid=101591137978457647779&rtpof=true&sd=true" target="_blank">Acceso al sprint backlog</a></td>
     </tr>
     <tr>
       <td>Responsabilidades </td>
@@ -406,7 +406,7 @@ e) Red de infraestructura
     </tr>
     <tr>
       <td>Calendario</td>
-      <td>Cierre semana 18/09</td>
+      <td>Cierre semana 12/05/25</td>
     </tr>
     <tr>
       <td>Inconvenientes: </td>
@@ -423,7 +423,7 @@ e) Red de infraestructura
     </tr>
     <tr>
       <td>Sprint Backlog</td>
-      <td><a href="" target="_blank">Acceso al sprint backlog</a></td>
+      <td><a href="https://docs.google.com/spreadsheets/d/1Er0NlJrM5iQUvoIV5xsin-yt8LmbU6jK/edit?usp=drive_link&ouid=101591137978457647779&rtpof=true&sd=true" target="_blank">Acceso al sprint backlog</a></td>
     </tr>
     <tr>
       <td>Responsabilidades </td>
@@ -431,7 +431,7 @@ e) Red de infraestructura
     </tr>
     <tr>
       <td>Calendario</td>
-      <td>Cierre semana 23/10</td>
+      <td>Cierre semana 02/06/25</td>
     </tr>
     <tr>
       <td>Inconvenientes: </td>
