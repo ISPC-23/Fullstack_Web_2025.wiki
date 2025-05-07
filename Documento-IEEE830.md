@@ -286,9 +286,9 @@ RNF10. Backup y recuperación
 - El sistema deberá contar con mecanismos automáticos de respaldo diario de la base de datos.
 - En caso de fallo, deberá permitir la recuperación del sistema a partir de la última copia de seguridad en un plazo máximo de 2 horas.
 
-## 3.3 Interfaces Externas 
+# 4. Interfaces Externas 
 
-### 3.3.1 Interfaces de Hardware. 
+## 4.1 Interfaces de Hardware. 
 
 El sistema web e-commerce no requiere hardware especializado, ya que funcionará sobre una infraestructura estándar de computación. A continuación se describen los dispositivos físicos necesarios para los distintos actores del sistema:
 
@@ -309,7 +309,7 @@ c) Para el servidor (si se aloja localmente)
   - Conectividad a Internet con IP fija (opcional, si se autohospeda).
 -**En nuestro caso utilizamos servicios de hosting en la nube, por ello el proveedor se encargará del hardware necesario para el despliegue del sistema.**
 
-### 3.3.2 Interfaces de Software. 
+## 4.2 Interfaces de Software. 
 
 El sistema web e-commerce se integrará con distintos módulos y servicios de software para garantizar el funcionamiento completo de la plataforma. A continuación se detallan las interfaces más relevantes:
 
@@ -335,7 +335,7 @@ e) Frameworks y dependencias
  f) Sistema operativo
 - El sistema estará alojado en servidores con sistema operativo Linux (Ubuntu Server u otra distribución), aunque será accesible desde cualquier sistema operativo moderno mediante navegador web.
 
-### 3.3.3 Interfaces de Comunicación. 
+## 4.3 Interfaces de Comunicación. 
 
 El sistema utilizará diversos protocolos y mecanismos de red para el intercambio de información entre sus componentes internos y servicios externos. A continuación se detallan los principales aspectos de la comunicación:
 
@@ -357,11 +357,11 @@ e) Red de infraestructura
 - El sistema estará alojado en un servidor conectado a Internet.
 - La disponibilidad y rendimiento del sistema dependerán de la calidad del servicio de red proporcionado por el proveedor de hosting.
 
-# 4. Product Backlog
+# 5. Product Backlog
 
 [Acceso al product backlog + historias de usuario](https://docs.google.com/spreadsheets/d/1JdPIkt9fSdkTc84xmPQ4llDX9_u1-tUj/edit?usp=drive_link&ouid=101591137978457647779&rtpof=true&sd=true)
 
-# 5. Sprints
+# 6. Sprints
 
 <table>
   <tbody>
