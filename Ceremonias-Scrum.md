@@ -47,7 +47,20 @@ medida que se van completando).
 - Verificamos que hayamos alcanzado el goal del sprint
 - Confirmamos el 100% del milestone correspondiente al sprint 0
 - Espacio de preguntas y respuestas acerca de lo realizado y pautas para el próximo sprint
-- Revisamos y acomodamos el product backlog
+- Revisamos y acomodamos el product backlog.
+
+### Retrospective
+Fecha: 28/04/25
+
+-Participa el total de los integrantes
+-Todo el equipo colaboró en la actualización y revisión de la wiki, la documentación técnica y funcional, los issues (cerrados y abiertos), y tablero del proyecto.
+-Se verificó que se haya alcanzado el objetivo definido para el Sprint 0.
+-Confirmamos que el 100% del milestone correspondiente al Sprint 0 ha sido cerrado.
+-Se generó un espacio abierto para resolver dudas, hacer aclaraciones y presentar propuestas para el próximo sprint.
+-Además de revisar entre todos las pautas del sprint 1. 
+
+
+***
 
 ## Sprint 1
 
@@ -61,6 +74,29 @@ Se llevó a cabo la reunión de Sprint Planning correspondiente al Sprint 1 del 
 Además el equipo se compromete a mantener actualizado el tablero de tareas.
 Federico (Scrum Master) supervisará el cumplimiento de plazos y coordinará los Daily Meetings.
 
+### Review
+
+**_Fecha_**: 21/04/25
+
+**_Participa el total de los integrantes_**
+
+-Se completaron las tareas planificadas según lo establecido en la Sprint Planning.
+-El tablero de tareas se mantuvo actualizado durante todo el Sprint.
+-Todos los miembros del equipo cumplieron con las tareas que se asignaron. 
+
+***
+
+### Retrospective
+Fecha: 14/05/25
+
+-Todos los miembros del equipo participaron activamente en la planificación y ejecución del Sprint.
+-Las Dailys fueron regulares y permitieron un seguimiento claro del progreso. Como equipo hacemos las dailys por nuestro grupo de Whatsapp. 
+-Discutimos sobre cambios realizados por un miembro del equipo que luego no se vieron reflejados porque nos falto más comunicación, los cuáles deberán corregirse para el próximo sprint. 
+-Corroboramos que se hayan agregado los cambios que se sugirieron en el sprint 0. 
+-Finalizamos la reunión fijando pautas para continuar con el trabajo. 
+
+
+***
 
 ***
 
