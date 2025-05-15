@@ -1,6 +1,6 @@
 # Especificación de requisitos de software
 
-Proyecto: Sitio de E-commerce para bicicletería "Tienda Full"
+Proyecto: Sitio de E-commerce para bicicletería "Tienda Full Bike"
 
 2025
 
