@@ -98,6 +98,23 @@ Fecha: 14/05/25
 
 ***
 
+## Sprint 2
+
+### Planning
+
+**_Fecha_**: 26/05/25
+
+**_Participa el total de los integrantes_**
+
+-Lectura y análisis de las consignas de entrega de este sprint:
+Se comienza la reunión revisando en detalle las consignas específicas que definen los objetivos del sprint 2. Esto incluye analizar qué se espera que esté finalizado, cuáles son los entregables principales y qué criterios de aceptación deben cumplirse.
+-Verificación del estado de tareas de sprints anteriores:
+Antes de avanzar con nuevas tareas con el equipo revisamos el estado del tablero Kanban para identificar qué elementos de trabajo de sprints anteriores ya fueron completados y cuáles aún están en curso o pendientes. Esto nos permite como equipo ajustar la planificación y ver si hay tareas que deben ser reprogramadas o finalizadas antes de comenzar con las nuevas.
+-Creación y registro de nuevas historias de usuario:
+En base a las consignas y los objetivos del sprint, se generan nuevas historias de usuario que representen de forma clara y detallada las tareas que deben llevarse a cabo. Cada historia incluirá una descripción y criterios de aceptación. Estas historias se cargan en el tablero Kanban para facilitar el seguimiento del trabajo.
+-Distribución de tareas entre los desarrolladores:
+Finalmente, se asignan las tareas a los distintos integrantes del equipo de desarrollo, teniendo en cuenta las habilidades, intereses y disponibilidad de cada uno. 
+
 ***
 
 
