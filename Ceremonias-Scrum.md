@@ -117,4 +117,14 @@ Finalmente, se asignan las tareas a los distintos integrantes del equipo de desa
 
 ***
 
+### Review
 
+**_Fecha_**: 02/06/25
+
+**_Participa el total de los integrantes_**
+
+Durante el desarrollo del Sprint 2, se cumplió satisfactoriamente con todas las tareas establecidas en la planificación. Participaron todos los integrantes del equipo, lo que permitió trabajar de manera colaborativa desde el inicio. 
+Se comenzó la reunión con la lectura y análisis de las consignas específicas del sprint, lo que facilitó una comprensión clara de los objetivos, entregables y criterios de aceptación. 
+ En conjunto, el sprint se llevó a cabo de manera ordenada, eficiente y alineada con las prácticas ágiles propuestas.
+
+***
