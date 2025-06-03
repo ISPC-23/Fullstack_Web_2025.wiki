@@ -22,13 +22,13 @@ Establecer medidas y procedimientos de seguridad para proteger los datos de los 
 - **Gestión de Sesiones Segura:**  
   Implementar sesiones con tiempos de expiración definidos y regeneración de tokens al autenticarse. Esto previene el **hijacking** de sesiones y reduce la ventana de oportunidad de un atacante.
 
-- **Botón de Arrepentimiento:**  
+- **Botón de Arrepentimiento (solo en versión mobile):**  
   En Tienda Full, estamos comprometidos con brindar la mejor experiencia de compra a nuestros clientes. Es por ello que hemos implementado el botón de arrepentimiento en nuestra aplicación. Este mecanismo no solo cumple con la normativa vigente, sino que también: Fortalece la confianza del cliente, al otorgar un plazo para reconsiderar la compra, demostramos transparencia y respeto por las decisiones de nuestros usuarios. Consideramos que un cliente satisfecho es más propenso a realizar futuras compras. Al facilitar el proceso de devolución, evitamos situaciones de insatisfacción que podrían llevar a la pérdida de clientes. Evitamos además, las compras fraudulentas (Generadas por estafas virtuales). Estamos convencidos de que el botón de arrepentimiento es una herramienta valiosa que beneficia tanto a nuestros clientes como a nuestro negocio.
 
 ### **1.3 Acceso a Datos Personales y Medidas de Seguridad**
 
 - **Acceso:**  
-  Los usuarios podrán acceder a sus datos personales y solicitar su rectificación o eliminación enviando un correo electrónico a nuestra empresa, solicitando la baja de la app.
+  Los usuarios podrán acceder a sus datos personales y solicitar su rectificación o eliminación enviando un correo electrónico a nuestra empresa, solicitando la baja.
 
 - **Seguridad:**  
   Se implementará la **Autenticación Multifactor (MFA)** para reforzar la seguridad de los usuarios.  
@@ -46,7 +46,7 @@ Cada política mencionada está orientada a prevenir vulnerabilidades específic
 
 ### **1.5 Encargados del Tratamiento de Datos**
 
-En **Tienda Full**, no se contratarán terceros para el tratamiento de los datos personales. Todo el proceso de gestión y protección de datos será llevado a cabo internamente para garantizar la máxima confianza y seguridad a nuestros clientes.
+En **Tienda Full Bike**, no se contratarán terceros para el tratamiento de los datos personales. Todo el proceso de gestión y protección de datos será llevado a cabo internamente para garantizar la máxima confianza y seguridad a nuestros clientes.
 
 ### **1.6 Auditorías y Revisión de Políticas**
 
@@ -80,7 +80,7 @@ En el futuro, si se requiere una solución más robusta de gestión de usuarios 
 
 Este documento será revisado y actualizado periódicamente para garantizar su adecuación a la normativa vigente en cuanto a la protección de datos y la seguridad de la información.
 
-## 3. Sistema de Gestión de Riesgos - Aplicación Móvil Tienda Full
+## 3. Sistema de Gestión de Riesgos - Aplicación Móvil Tienda Full Bike
 
 ### 3.1. Cifrado de Datos (HTTPS)
 * Descripción: Asegurar que todo tráfico entre la aplicación y el servidor se realice a través de HTTPS para prevenir ataques de Man-in-the-Middle (MITM).
@@ -95,12 +95,12 @@ Descripción: Las contraseñas se almacenarán utilizando un algoritmo de hash s
 ### 3.3. Política de Contraseñas Fuertes
 Descripción: Exigir contraseñas con un mínimo de 8 caracteres, mayúsculas, minúsculas, números y símbolos.
 * Frecuencia de Revisión: Revisión de políticas de seguridad semestral.
-* Responsables:Liendo Germán, Cabrera Veronica Soledad
+* Responsables:Krenn Federico, Cabrera Veronica Soledad
 
 ### 3.4. Protección contra Ataques de Inyección (SQLi/XSS)
 Descripción: Validar y sanear todas las entradas de usuario para evitar vulnerabilidades de inyección SQL o cross-site scripting (XSS).
 * Frecuencia de Revisión: Cada vez que se añaden nuevas funcionalidades o cambios a la lógica de entrada de datos. Auditoría trimestral.
-* Responsables: Blasiche Andrés, Castillo Fernanda
+* Responsables: Blasiche Andrés, Gillini Emiliano
 
 ### 3.5. Gestión de Sesiones Segura
 Descripción: Implementar sesiones con tiempos de expiración definidos y regeneración de tokens al autenticarse.
@@ -110,9 +110,9 @@ Descripción: Implementar sesiones con tiempos de expiración definidos y regene
 ### 3.6. Botón de Arrepentimiento
 Descripción: Implementar un mecanismo de devolución de compras para cumplir con normativas y prevenir insatisfacción o fraude.
 * Frecuencia de Revisión: Revisión trimestral de las políticas de devolución y auditoría de las transacciones fraudulentas anualmente.
-* Responsables: Castillo Fernanda, Cabrera Veronica Soledad
+* Responsables: Blasiche Andrés, Cabrera Veronica Soledad
 
-## 4. Interrelación Ciberseguridad y Proyecto Tienda Full
+## 4. Interrelación Ciberseguridad y Proyecto Tienda Full Bike
 
 A continación presentamos la relación entre los Requerimientos Funcionales y las Políticas de Seguridad sugeridas, incluyendo las que los usuarios no solicitan directamente, pero que deben implementarse como buenas prácticas de ciberseguridad:
 
@@ -123,7 +123,6 @@ Almacenamiento Seguro de Contraseñas: Implementar hashing seguro para contrase�
 ### 4.2. Inicio de Sesión
 Gestión de Sesiones Segura: El sistema debería implementar sesiones seguras con expiración automática. Esto no es solicitado por los usuarios, pero previene el secuestro de sesiones y el acceso no autorizado.
 
-Autenticación de Dos Factores (2FA): Los usuarios solicitan esta funcionalidad, lo cual eleva el nivel de seguridad en el inicio de sesión.
 
 Bloqueo de Usuario tras 3 Intentos Fallidos: Se debe acompañar esta medida con un sistema de alertas para que el usuario sea notificado del bloqueo. Aunque solicitado por el usuario, es crucial reforzarlo con monitoreo adicional.
 
