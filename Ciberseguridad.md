@@ -14,7 +14,7 @@ Establecer medidas y procedimientos de seguridad para proteger los datos de los 
   Las contraseñas se almacenarán en la base de datos utilizando un algoritmo de hash seguro proporcionado por **Django Rest Framework** a través del método `create` de su serializer, lo que dificulta el robo de credenciales incluso si se compromete la base de datos.
 
 - **Política de Contraseñas Fuertes:**  
-  Se requerirá una contraseña con un mínimo de 8 caracteres, incluyendo mayúsculas, minúsculas, números y símbolos. Esto previene ataques de **fuerza bruta** y **diccionario**.
+  Se requerirá una contraseña con un mínimo de 6 caracteres, incluyendo mayúsculas, minúsculas, números y símbolos. Esto previene ataques de **fuerza bruta** y **diccionario**.
 
 - **Protección contra Ataques de Inyección (SQLi/XSS):**  
   Validar y sanear todas las entradas de usuario, especialmente en campos que puedan ser utilizados en consultas SQL o renderizados en el frontend, para evitar vulnerabilidades de **inyección SQL** o **cross-site scripting (XSS)**.
