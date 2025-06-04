@@ -119,7 +119,7 @@ Finalmente, se asignan las tareas a los distintos integrantes del equipo de desa
 
 ### Review
 
-**_Fecha_**: 02/06/25
+**_Fecha_**: 01/06/25
 
 **_Participa el total de los integrantes_**
 
@@ -128,3 +128,16 @@ Se comenzó la reunión con la lectura y análisis de las consignas específicas
  En conjunto, el sprint se llevó a cabo de manera ordenada, eficiente y alineada con las prácticas ágiles propuestas.
 
 ***
+
+### Retrospective
+
+**_Fecha_**: 03/06/25
+
+**_Participa el total de los integrantes_**
+
+La reunión inicial se centró en la lectura y análisis de las consignas específicas del sprint. Este momento fue clave para garantizar una comprensión compartida de los objetivos, entregables y criterios de aceptación. Como mejora respecto al sprint anterior, se prestó especial atención a la claridad del diseño de las interfaces, procurando una disposición más intuitiva y accesible de los elementos visuales.
+
+Además, se incorporaron prácticas orientadas a mejorar la accesibilidad del producto, como el uso de contrastes adecuados, la inclusión de etiquetas alternativas en imágenes y una navegación más fluida mediante teclado. Estas acciones buscan no solo cumplir con estándares técnicos, sino también asegurar una experiencia más inclusiva para todos los usuarios.
+
+En resumen, el sprint se desarrolló de forma ordenada y eficiente, en consonancia con las prácticas ágiles adoptadas, y con un avance significativo en términos de diseño centrado en el usuario y accesibilidad digital. Se cumplió con los objetivos del sprint. 
+
